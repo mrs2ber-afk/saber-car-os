@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "10.1",
-  "apkUrl": "https://github.com/mrs2ber-afk/saber-car-os/releases/download/v10.1/saber-car-os-10.1-public.apk",
-  "notes": "تحسينات شاملة للأداء والثبات على شاشات أندرويد 8.1: خيار نت البلوتوث في CarLink Hub، تحويل تلقائي للفلاشة عند انقطاع النت، حماية حرارة الشاشة، رسم عداد السرعة بـ Zero-Allocation 60fps، توحيد اتصالات الشبكة وإصلاح SSL للطقس والتحديثات، إدارة ذكية لرام Vosk وكاش الخرائط، ودرع تسجيل الأخطاء CrashShield."
+  "versionCode": 32,
+  "versionName": "10.2",
+  "apkUrl": "https://github.com/mrs2ber-afk/saber-car-os/releases/download/v10.2/saber-car-os-10.2-public.apk",
+  "notes": "تطوير جذري لشكل الخرائط ورسم مسار الطرق الحقيقي (v10.2): إضافة خرائط جوجل الهجينة (قمر صناعي + طرق وأسماء شوارع عربي مثل Android Auto تماماً) وخرائط جوجل النهارية والليلية، و4 محركات متتالية لرسم المسار الحقيقي على الطرق والملفات (OSRM Polyline + Valhalla العربي + HTTP Fallback) وخط مسار ثنائي الطبقة واضح فوق القمر الصناعي."
 }
